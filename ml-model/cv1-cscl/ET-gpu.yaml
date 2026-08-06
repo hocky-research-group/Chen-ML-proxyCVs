@@ -1,0 +1,60 @@
+seed: 1
+activation: silu
+aggr: add
+atom_filter: -1
+attn_activation: silu
+batch_size: 50
+inference_batch_size: 50
+coord_files: null
+cutoff_lower: 180.0
+cutoff_upper: 380.0
+dataset: HDF5
+dataset_arg:
+  label: energy
+dataset_root: configs-cv1.h5
+derivative: false
+distance_influence: both
+early_stopping_patience: 100
+# ema_alpha_neg_dy: 1.0
+ema_alpha_y: 1.0
+embed_files: null
+embedding_dimension: 32
+energy_files: null
+y_weight: 1.0e-01
+y_atomic_weight: 100.0
+force_files: null
+# neg_dy_weight: 1.0
+# load_model: init-model.ckpt
+reset_trainer: true
+log_dir: logs/
+lr: 0.001
+lr_factor: 0.5
+lr_min: 1.0e-05
+lr_patience: 10
+max_num_neighbors: 128
+max_z: 10
+model: equivariant-transformer
+neighbor_embedding: true
+ngpus: 1
+num_epochs: 1000
+num_heads: 4
+num_layers: 2
+num_nodes: 1
+num_rbf: 64
+num_workers: 4
+output_model: Scalar
+precision: 32
+rbf_type: expnorm
+redirect: false
+# reduce_op: add
+reduce_op: mean
+save_interval: 1
+splits: null
+standardize: false
+test_interval: 10
+train_size: 0.90
+val_size: 0.10
+test_size: 0
+trainable_rbf: true
+weight_decay: 0.0
+box_vecs: [[1498.5892334, 0.0, 0.0], [0.0, 1498.5892334, 0.0], [0.0, 0.0, 1498.5892334]]

@@ -1,0 +1,81 @@
+activation: silu
+aggr: add
+atom_filter: -1
+attn_activation: silu
+batch_size: 50
+box_vecs:
+- - 1498.5892334
+  - 0.0
+  - 0.0
+- - 0.0
+  - 1498.5892334
+  - 0.0
+- - 0.0
+  - 0.0
+  - 1498.5892334
+charge: false
+coord_files: null
+cutoff_lower: 180.0
+cutoff_upper: 380.0
+dataset: HDF5
+dataset_arg:
+  label: energy
+dataset_root: ../configs-cv0.h5
+derivative: false
+distance_influence: both
+early_stopping_patience: 100
+ema_alpha_neg_dy: 1.0
+ema_alpha_y: 1.0
+ema_alpha_y_atomic: 1.0
+embed_files: null
+embedding_dimension: 32
+energy_files: null
+equivariance_invariance_group: O(3)
+force_files: null
+gradient_clipping: 0.0
+inference_batch_size: 50
+load_model: init-model.ckpt
+log_dir: logs
+lr: 0.001
+lr_factor: 0.5
+lr_metric: val_total_mse_loss
+lr_min: 1.0e-05
+lr_patience: 10
+lr_warmup_steps: 0
+max_num_neighbors: 128
+max_z: 10
+model: equivariant-transformer
+neg_dy_weight: 1.0
+neighbor_embedding: true
+ngpus: 1
+num_epochs: 1000
+num_heads: 4
+num_layers: 2
+num_nodes: 1
+num_rbf: 64
+num_workers: 4
+output_model: Scalar
+precision: 32
+prior_model: null
+rbf_type: expnorm
+redirect: false
+reduce_op: mean
+reset_trainer: true
+save_interval: 1
+seed: 1
+spin: false
+splits: null
+standardize: false
+tensorboard_use: false
+test_interval: 10
+test_size: 0
+train_size: 0.9
+trainable_rbf: true
+val_size: 0.1
+wandb_name: training
+wandb_project: training_
+wandb_resume_from_id: null
+wandb_use: false
+weight_decay: 0.0
+y_atomic_weight: 100.0
+y_weight: 0.1
